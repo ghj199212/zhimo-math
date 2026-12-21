@@ -1,0 +1,32 @@
+name: 课堂使用反馈
+description: 报告软件问题、下载问题，或提出数学教学功能建议
+body:
+  - type: markdown
+    attributes:
+      value: 感谢您帮助改进知墨数学。反馈会公开显示，请先隐去学生姓名、成绩及其他个人信息。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 反馈类型
+      options:
+        - 书写与触摸
+        - 函数、公式与几何绘图
+        - PDF、笔记与导出
+        - 网站、下载与安装
+        - 新功能建议
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 问题或建议
+      description: 请说明课堂场景、实际操作及您期待的效果。如遇故障，请尽量写出复现步骤。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 软件版本和设备
+      placeholder: 例如 v0.2.0，Windows 11，触摸大屏，手指书写
+
