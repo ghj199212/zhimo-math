@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>知墨数学 · 高中数学课堂手写笔记与 PDF 批注软件</title>
+  <meta name="description" content="知墨数学是高洪吉为高中数学课堂制作的 Windows 笔记软件。支持 PDF 手写批注、函数图像演示、几何作图和公式插入。笔记保存在本机，免费下载。">
+  <meta name="theme-color" content="#f4f8ff">
+  <meta property="og:title" content="知墨数学 · 为数学课堂而写">
+  <meta property="og:description" content="用手指或触控笔在讲义上写板书，演示函数变化，课后导出带批注的 PDF。免费下载 Windows 版。">
+  <meta property="og:image" content="https://ghj199212.github.io/zhimo-math/assets/classroom.webp">
+  <link rel="canonical" href="https://ghj199212.github.io/zhimo-math/">
+  <link rel="icon" type="image/png" href="assets/ink.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#home"><img src="assets/ink.png" width="38" height="38" alt="">知墨数学</a>
+      <nav id="links" aria-label="主导航">
+        <a href="#features">功能介绍</a>
+        <a href="#guide">使用教程</a>
+        <a href="#updates">更新日志</a>
+        <a href="https://github.com/ghj199212/zhimo-math/issues/new/choose" target="_blank" rel="noopener">意见反馈<span class="out" aria-hidden="true">↗</span></a>
+      </nav>
+      <a class="btn primary small" href="#download"><i class="icon download"></i>免费下载</a>
+      <button class="menu" type="button" aria-label="网站导航" aria-expanded="false" aria-controls="links"><span></span></button>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap intro">
+        <div class="copy" id="download">
+          <h1 id="title">知墨数学</h1>
+          <img class="slogan" src="assets/slogan.png" alt="为数学课堂而写" width="800" height="164">
+          <p>手写批注 PDF，画几何图，演示函数变化。<br class="wide">支持手指和触控笔，笔记自动保存在本机。</p>
+          <div class="actions">
+            <a class="btn primary" href="https://github.com/ghj199212/zhimo-math/releases/download/v0.2.0/ZhimoMath-0.2.0-Setup-x64.exe"><i class="icon windows"></i>下载 Windows 版</a>
+            <a class="btn secondary" href="https://github.com/ghj199212/zhimo-math/releases/download/v0.2.0/ZhimoMath-0.2.0-Portable-x64.zip"><i class="icon download"></i>免安装版</a>
+          </div>
+          <div class="meta">v0.2.0 <span>·</span> Windows x64 <span>·</span> <a href="#install">安装说明 <b aria-hidden="true">›</b></a></div>
+        </div>
+        <div class="showcase">
+          <img class="sketch curve" src="assets/parabola.png" alt="">
+          <img class="sketch cube" src="assets/solid.png" alt="">
+          <img class="sketch equation" src="assets/equation.png" alt="">
+          <button class="preview" data-preview="classroom" aria-label="放大知墨数学课堂界面截图">
+            <img class="screen" src="assets/classroom.webp" width="1890" height="1213" fetchpriority="high" alt="二次函数的图象与性质讲义上的手写解题步骤、抛物线、圈注和便利贴">
+            <i class="icon expand"></i>
+          </button>
+          <img class="stylus" src="assets/stylus.webp" alt="">
+        </div>
+      </div>
+    </section>
+    <section class="wrap tools" id="features" aria-label="功能介绍">
+      <div class="tabs" role="tablist" aria-label="选择课堂功能">
+        <button id="tab-pens" role="tab" aria-selected="true" aria-controls="pens">
+          <img src="assets/annotate.png" width="46" height="46" alt="">讲义批注
+        </button>
+        <button id="tab-graph" role="tab" aria-selected="false" aria-controls="graph" tabindex="-1">
+          <img src="assets/plot.png" width="46" height="46" alt="">函数绘图
+        </button>
+        <button id="tab-geometry" role="tab" aria-selected="false" aria-controls="geometry" tabindex="-1">
+          <img src="assets/shapes.png" width="46" height="46" alt="">几何作图
+        </button>
+        <button id="tab-formulas" role="tab" aria-selected="false" aria-controls="formulas" tabindex="-1">
+          <img src="assets/sigma.png" width="46" height="46" alt="">常用公式
+        </button>
+        <button id="tab-teaching" role="tab" aria-selected="false" aria-controls="teaching" tabindex="-1">
+          <img src="assets/present.png" width="46" height="46" alt="">授课模式
+        </button>
+      </div>
+      <div class="feature" role="tabpanel" id="pens" aria-labelledby="tab-pens" tabindex="0">
+        <div>
+          <h2>在讲义上，边讲边写</h2>
+          <p>导入 PDF，直接在例题旁写下推导。用荧光笔标出关键条件，再用红笔圈出容易出错的符号。</p>
+          <ul>
+            <li>钢笔、圆珠笔、铅笔、荧光笔均可调色和调粗细。</li>
+            <li>矩形或自由框选笔迹，旋转、复制或统一改色。</li>
+            <li>双指平移和缩放，手指和无压感触控笔都能写。</li>
+          </ul>
+        </div>
+        <button class="preview" data-preview="pens" aria-label="放大画笔设置截图">
+          <img class="screen" loading="lazy" src="assets/pens.webp" alt="讲义上的画笔类型、颜色、粗细、线型和透明度设置" width="1828" height="1164">
+          <i class="icon expand"></i>
+        </button>
+      </div>
+      <div class="feature" role="tabpanel" id="graph" aria-labelledby="tab-graph" tabindex="0" hidden>
+        <div>
+          <h2>拖动参数，看图像变化</h2>
+          <p>在函数绘图窗口选取 <i>y = a(x − h)² + k</i>。先让学生预测顶点的位置，再拖动滑块验证。</p>
+          <ul>
+            <li>调节 a 看开口方向和大小，调节 h、k 看顶点移动。</li>
+            <li>添加多条曲线，查看可见范围内零点和交点的近似坐标。</li>
+            <li>插入讲义后，双击图像即可再次编辑。</li>
+          </ul>
+        </div>
+        <button class="preview" data-preview="graph" aria-label="放大函数绘图截图">
+          <img class="screen" loading="lazy" src="assets/graph.webp" alt="函数绘图窗口中的二次函数、参数滑块与两个零点" width="1828" height="1164">
+          <i class="icon expand"></i>
+        </button>
+      </div>
+      <div class="feature" role="tabpanel" id="geometry" aria-labelledby="tab-geometry" tabindex="0" hidden>
+        <div>
+          <h2>画完停半秒，图形自动规整</h2>
+          <p>徒手画出三角形、矩形或圆，停笔按住约半秒，线条就会自动规整。想保留原来的笔迹，继续拖动即可。</p>
+          <ul>
+            <li>17 种几何工具，涵盖平面图形和立体图形。</li>
+            <li>沿直尺或量角器边缘画线，用虚线标示辅助线。</li>
+            <li>插入坐标系和网格，标出关键点的位置。</li>
+          </ul>
+        </div>
+        <button class="preview" data-preview="geometry" aria-label="放大几何工具截图">
+          <img class="screen" loading="lazy" src="assets/geometry.webp" alt="几何工具中的三角形、长方体、圆锥、坐标系与线型选项" width="1828" height="1164">
+          <i class="icon expand"></i>
+        </button>
+      </div>
+      <div class="feature" role="tabpanel" id="formulas" aria-labelledby="tab-formulas" tabindex="0" hidden>
+        <div>
+          <h2>把常用公式放到例题旁</h2>
+          <p>讲三角恒等变换时，打开「插入」里的「常用公式」，选择二倍角公式，再用不同颜色标出代入过程。</p>
+          <ul>
+            <li>36 个常用公式，涵盖三角函数、数列、导数等内容。</li>
+            <li>双击已插入的公式可以继续修改。</li>
+            <li>用便利贴留下问题，用课堂表情标记重点。</li>
+          </ul>
+        </div>
+        <button class="preview" data-preview="formulas" aria-label="放大常用公式截图">
+          <img class="screen" loading="lazy" src="assets/formulas.webp" alt="常用公式中的三角函数分类与正弦二倍角等公式" width="1828" height="1164">
+          <i class="icon expand"></i>
+        </button>
+      </div>
+      <div class="feature" role="tabpanel" id="teaching" aria-labelledby="tab-teaching" tabindex="0" hidden>
+        <div>
+          <h2>先遮住答案，留时间思考</h2>
+          <p>按 <kbd>F5</kbd> 进入授课模式，收起侧栏，让讲义占据大屏。用遮盖工具框住解题步骤，讲到哪一步就点开哪一步。</p>
+          <ul>
+            <li>把工具栏停靠在屏幕上、下、左、右任意一边。</li>
+            <li>用激光笔指示图像，临时笔迹会自动消失。</li>
+            <li>课后导出带批注的 PDF，或把当前页保存为 PNG。</li>
+          </ul>
+        </div>
+        <button class="preview" data-preview="teaching" aria-label="放大授课模式截图">
+          <img class="screen" loading="lazy" src="assets/teaching.webp" alt="授课模式收起侧栏，大屏展示完整的二次函数讲义" width="2560" height="1440">
+          <i class="icon expand"></i>
+        </button>
+      </div>
+    </section>
+    <section class="guide" id="guide" aria-labelledby="guide-title">
+      <div class="wrap split">
+        <h2 id="guide-title">使用教程</h2>
+        <div class="lessons">
+          <details id="install" open>
+            <summary>如何选择安装版和免安装版？</summary>
+            <p>两个版本功能相同，均适用于 Windows x64 电脑和触摸大屏。</p>
+            <p><a href="https://github.com/ghj199212/zhimo-math/releases/download/v0.2.0/ZhimoMath-0.2.0-Setup-x64.exe">安装版 EXE · 134.23 MiB</a>　适合常用电脑。双击安装程序，跟随向导安装后，从开始菜单打开知墨数学。</p>
+            <p><a href="https://github.com/ghj199212/zhimo-math/releases/download/v0.2.0/ZhimoMath-0.2.0-Portable-x64.zip">免安装版 ZIP · 134.47 MiB</a>　适合在不同教室使用。完整解压 ZIP 后，双击文件夹里的 <strong>知墨数学.exe</strong>。</p>
+            <p>本版程序未签名，Windows 可能显示「未知发布者」。可下载 <a href="https://github.com/ghj199212/zhimo-math/releases/download/v0.2.0/SHA256SUMS.txt">SHA‑256 校验文件</a>核对安装包或压缩包。</p>
+          </details>
+          <details>
+            <summary>如何导入讲义或新建横线笔记？</summary>
+            <p>点击「导入 PDF」或把 PDF 拖进窗口。用页面缩略图定位例题，点「添加页面」可以插入草稿纸。</p>
+            <p>在笔记库中点「新建笔记」，可选空白纸、横线纸、方格纸或点阵纸。横线间距可在 16 至 80 pt 之间调节。用文件夹区分班级和章节，收藏常用讲义。</p>
+          </details>
+          <details>
+            <summary>如何在大屏上写字、换笔和翻页？</summary>
+            <p>选中画笔后，用一根手指或触控笔写字。再点一次画笔，调整笔型、颜色和粗细。用双指平移或缩放页面，切换到手掌工具可用单指拖动。</p>
+            <p>点底部的左右箭头翻页。在「设置」中调整工具栏位置和笔记署名，点「授课模式」放大讲义。</p>
+          </details>
+          <details>
+            <summary>如何分享板书，或换一台电脑继续编辑？</summary>
+            <p>两种版本都将笔记自动保存在当前电脑上。课后点「导出」，选择「带批注 PDF」分享整份讲义，或选「当前页图片」保存单页 PNG。导出的 PDF 会保留遮盖效果，遮盖下的原文仍可提取。</p>
+            <p>换电脑时，选择「可编辑笔记备份」导出 .zmath 文件。把它复制到另一台电脑，拖入知墨数学即可继续编辑。使用免安装版时也要单独带上备份。</p>
+          </details>
+          <details>
+            <summary>课堂常用快捷键有哪些？</summary>
+            <dl class="shortcuts">
+              <div><dt>钢笔 / 圆珠笔</dt><dd><kbd>F</kbd> / <kbd>P</kbd></dd></div>
+              <div><dt>橡皮擦 / 浏览</dt><dd><kbd>E</kbd> / <kbd>H</kbd></dd></div>
+              <div><dt>换色 / 指定颜色</dt><dd><kbd>C</kbd> / <kbd>1–6</kbd></dd></div>
+              <div><dt>撤销 / 重做</dt><dd><kbd>Ctrl + Z</kbd> / <kbd>Ctrl + Y</kbd></dd></div>
+              <div><dt>新建 / 导入</dt><dd><kbd>Ctrl + N</kbd> / <kbd>Ctrl + O</kbd></dd></div>
+              <div><dt>上一页 / 下一页</dt><dd><kbd>←</kbd> / <kbd>→</kbd></dd></div>
+              <div><dt>授课 / 全屏 / 退出</dt><dd><kbd>F5</kbd> / <kbd>F11</kbd> / <kbd>Esc</kbd></dd></div>
+            </dl>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="wrap split updates" id="updates" aria-labelledby="updates-title">
+      <h2 id="updates-title">更新日志</h2>
+      <div>
+        <h3>v0.2.0 <time datetime="2026-12-21">2026 年 12 月 21 日</time></h3>
+        <ul>
+          <li>画完停笔自动修正图形，矩形和自由框选支持旋转、复制与笔迹调整。</li>
+          <li>新增常用公式、便利贴和课堂表情，支持调节横线纸间距。</li>
+          <li>可调整工具栏位置和笔记署名，增加钢笔、橡皮擦和换色快捷键。</li>
+        </ul>
+        <a href="https://github.com/ghj199212/zhimo-math/releases/tag/v0.2.0">查看完整发布说明与下载文件 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap about">
+      <div>
+        <h2>关于知墨数学</h2>
+        <p>知墨数学由高中数学教师高洪吉开发。欢迎分享您在课堂上遇到的问题和希望增加的教学工具。</p>
+      </div>
+      <a class="btn secondary" href="https://github.com/ghj199212/zhimo-math/issues/new/choose" target="_blank" rel="noopener">提交意见反馈 <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="wrap credit">
+      <span>© 2026 高洪吉 · 知墨数学</span>
+      <a href="https://github.com/ghj199212/zhimo-math/issues">查看已有反馈</a>
+      <a href="https://github.com/ghj199212/zhimo-math">GitHub</a>
+    </div>
+  </footer>
+  <dialog aria-label="软件截图预览">
+    <div class="viewer">
+      <button class="close" aria-label="关闭预览">×</button>
+      <img alt="">
+      <div class="controls">
+        <button aria-label="上一张">‹</button>
+        <span aria-live="polite"></span>
+        <button aria-label="下一张">›</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
